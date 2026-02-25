@@ -56,6 +56,8 @@ vim.filetype.add {
 Currently trying to get this added to the [nvim-treesitter supported languages list](https://github.com/nvim-treesitter/nvim-treesitter?tab=readme-ov-file#supported-languages).
 Will update this README when accomplished...
 
+The current Zig binding only works with Zig 0.14 and not later nor earlier (this is coming from the upstream official Zig binding for tree-sitter itself).
+
 [ci]: https://github.com/will-gebbie/tree-sitter-fasta/actions/workflows/ci.yml/badge.svg
 [npm]: https://img.shields.io/npm/v/tree-sitter-fasta?logo=npm
 [crates]: https://img.shields.io/crates/v/tree-sitter-fasta?logo=rust
